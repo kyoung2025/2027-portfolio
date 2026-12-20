@@ -56,7 +56,7 @@ h3{
 }
 .contact-container{
     /* border: 2px solid tomato; */
-    margin-top: 160px;
+    margin-top: 120px;
 }
 .contact-text-container{
     /* border: 2px solid tomato; */
@@ -181,9 +181,16 @@ h1{
     background-size: contain;
     background-repeat: no-repeat;
     background-position: center;
-    background-color: #1A1A1A;
+    background-color: #000;
 }
 .gallery-project:nth-child(5) .gallery-img:nth-child(2){
+    background-image: url(images/go-gluten/gluten-screenshot.png);
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-color: #000;
+}
+.gallery-project:nth-child(6) .gallery-img:nth-child(2){
     background-image: url(images/moon2.png);
     background-size: cover;
     /* background-repeat: no-repeat; */
@@ -210,6 +217,9 @@ h1{
 .project #header{
     background-image: none;
     z-index: 1;
+}
+.project p{
+    color: #888;
 }
 .project-img-container{
     /* border: 2px solid tomato; */
@@ -260,15 +270,20 @@ h1{
 }
 /* ---------------------Project Page - Husky Nav ---------------------------- */
 #husky-nav-page .project-img{
+    /* background-image: url(images/husky-nav-cover.png); */
+    /* background-size: contain; */
     background-image: url(images/husky-nav-cover.png);
     background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-color: #000;
 }
 #husky-nav-page .web-design-nav a:nth-child(3){
     font-weight: bold;
     color: #fff;
 }
 #husky-nav-page .project-info-container{
-    width: 380px;
+    /* width: 700px; */
 }
 /* ---------------------Project Page - Newspaper ---------------------------- */
 #newspaper-page .project-img{
@@ -290,3 +305,36 @@ h1{
 #newspaper-page .project-info-container{
     width: 840px;
 }
+/* ---------------------Project Page - Go Gluten ---------------------------- */
+#gluten-page .project-img{
+    background-image: url(images/go-gluten/gluten-screenshot.png);
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-color: #000;
+}
+#gluten-page .web-design-nav a:nth-child(4){
+    font-weight: bold;
+    color: #fff;
+}
+#gluten-page .project-info-container{
+    /* width: 730px; */
+}
+
+.project #header h2{
+    margin-top: 0;
+    color: #c5c5c5;
+    font-family: "Inter";
+    font-weight: 200;
+    font-size: 30px;
+}
+/* ---------------------Project Page - Sweet Mimi's ---------------------------- */
+#sweet-mimis-page .project-img{
+    background-image: url(images/sweet-mimis/mimis-screenshot.png);
+    background-size: contain;
+}
+#sweet-mimis-page .web-design-nav a:nth-child(5){
+    font-weight: bold;
+    color: #fff;
+}
+
